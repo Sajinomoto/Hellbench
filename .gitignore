@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Gradle and Minecraft run output
+.gradle/
+build/
+run/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated release products
+Products/*/
+!Products/.gitkeep
+
+# Local planning notes
+Hellbench-Planning.md
